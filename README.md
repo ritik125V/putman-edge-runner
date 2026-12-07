@@ -43,6 +43,12 @@ npx wrangler login
 npm run deploy
 ```
 
+#### Optional: Auto-Deploy via Cloudflare Workers Git Integration
+In **Cloudflare Dashboard → Workers & Pages → Settings → Build**:
+- **Build command**: `npm ci && npm run typecheck && npm test`
+- **Deploy command**: `npx wrangler deploy`
+- **Production branch**: `main`
+
 ### 4. Connect to Putman
 In your Putman web deployment (Vercel, Docker, or `.env.local`), point `NEXT_PUBLIC_API_RUNNER_URL` to your deployed Worker's `/api` base URL:
 ```env
