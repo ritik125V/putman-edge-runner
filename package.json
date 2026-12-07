@@ -1,0 +1,28 @@
+{
+  "name": "putman-edge-runner",
+  "version": "1.0.0",
+  "description": "Stateless Cloudflare Workers & Node.js API execution relay for Putman (0-CORS public endpoint runner)",
+  "license": "MIT",
+  "private": false,
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dev:node": "tsx src/server.ts",
+    "start": "tsx src/server.ts",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit",
+    "test": "tsx --test src/runnerEngine.test.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "hono": "^4.7.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250224.0",
+    "@types/node": "^22.13.4",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.3",
+    "wrangler": "^3.111.0"
+  }
+}
