@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "putman-edge-runner",
+  "name": "wakeup-api-runner",
   "main": "src/index.ts",
   "compatibility_date": "2025-02-24",
   "compatibility_flags": [
